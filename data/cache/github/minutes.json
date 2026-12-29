@@ -3,7 +3,7 @@
   "slug": "minutes",
   "repoUrl": "https://github.com/silverstein/minutes",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:39:29.344Z",
+  "lastSuccessAt": "2026-12-29T10:30:26.382Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:55.901Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "silverstein/minutes",
-      "stargazers_count": 1659,
-      "forks_count": 195,
-      "open_issues_count": 53,
+      "stargazers_count": 1662,
+      "forks_count": 197,
+      "open_issues_count": 50,
       "language": "Rust",
-      "pushed_at": "2026-12-23T00:40:51Z",
-      "updated_at": "2026-12-22T21:24:00Z",
+      "pushed_at": "2026-12-29T03:34:07Z",
+      "updated_at": "2026-12-29T04:40:45Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -73,7 +73,7 @@
     "latestReleaseAt": "2026-12-21T05:43:41Z",
     "homepage": "https://useminutes.app",
     "sync": {
-      "syncedAt": "2026-12-23T09:39:29.344Z",
+      "syncedAt": "2026-12-29T10:30:26.382Z",
       "source": "api"
     },
     "html": {

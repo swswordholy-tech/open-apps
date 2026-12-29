@@ -3,7 +3,7 @@
   "slug": "rfig",
   "repoUrl": "https://github.com/tamia6/rfig",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:39:55.923Z",
+  "lastSuccessAt": "2026-12-29T10:30:38.129Z",
   "partialFailures": [
     {
       "at": "2026-12-01T17:39:02.193Z",
@@ -24,7 +24,7 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-23T09:39:55.923Z",
+      "syncedAt": "2026-12-29T10:30:38.129Z",
       "source": "api"
     },
     "repository": {

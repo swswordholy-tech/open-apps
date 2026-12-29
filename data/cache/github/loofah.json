@@ -3,7 +3,7 @@
   "slug": "loofah",
   "repoUrl": "https://github.com/bart6114/loofah",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:38:16.659Z",
+  "lastSuccessAt": "2026-12-29T10:29:51.067Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:23.644Z",
@@ -39,16 +39,16 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-23T09:38:16.659Z",
+      "syncedAt": "2026-12-29T10:29:51.067Z",
       "source": "api"
     },
     "repository": {
       "full_name": "bart6114/loofah",
       "stargazers_count": 17,
       "forks_count": 2,
-      "open_issues_count": 14,
+      "open_issues_count": 15,
       "language": "TypeScript",
-      "pushed_at": "2026-12-11T12:15:49Z",
+      "pushed_at": "2026-12-26T16:24:28Z",
       "updated_at": "2026-12-17T13:49:44Z",
       "archived": false,
       "disabled": false,

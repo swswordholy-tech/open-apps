@@ -3,7 +3,7 @@
   "slug": "patzer",
   "repoUrl": "https://github.com/SikamikanikoBG/patzer",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:41:45.871Z",
+  "lastSuccessAt": "2026-12-29T10:31:58.810Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:49:58.721Z",
@@ -25,12 +25,12 @@
   "github": {
     "repository": {
       "full_name": "SikamikanikoBG/patzer",
-      "stargazers_count": 111,
-      "forks_count": 30,
-      "open_issues_count": 18,
+      "stargazers_count": 127,
+      "forks_count": 35,
+      "open_issues_count": 16,
       "language": "TypeScript",
-      "pushed_at": "2026-12-23T06:54:46Z",
-      "updated_at": "2026-12-23T00:21:04Z",
+      "pushed_at": "2026-12-29T04:49:53Z",
+      "updated_at": "2026-12-29T10:26:49Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -66,9 +66,9 @@
         "html_url": "https://github.com/SikamikanikoBG"
       }
     },
-    "latestReleaseAt": "2026-12-23T07:02:51Z",
+    "latestReleaseAt": "2026-12-29T04:58:05Z",
     "sync": {
-      "syncedAt": "2026-12-23T09:41:45.871Z",
+      "syncedAt": "2026-12-29T10:31:58.810Z",
       "source": "api"
     },
     "homepage": "https://sikamikanikobg.github.io/patzer/",

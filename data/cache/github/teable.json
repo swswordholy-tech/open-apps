@@ -3,7 +3,7 @@
   "slug": "teable",
   "repoUrl": "https://github.com/teableio/teable",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:44:22.775Z",
+  "lastSuccessAt": "2026-12-29T10:33:40.263Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:20:20.924Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "teableio/teable",
-      "stargazers_count": 22127,
-      "forks_count": 1375,
-      "open_issues_count": 87,
+      "stargazers_count": 22143,
+      "forks_count": 1377,
+      "open_issues_count": 75,
       "language": "TypeScript",
-      "pushed_at": "2026-12-23T08:41:21Z",
-      "updated_at": "2026-12-23T08:10:18Z",
+      "pushed_at": "2026-12-29T06:09:07Z",
+      "updated_at": "2026-12-29T06:29:54Z",
       "archived": false,
       "disabled": false,
       "default_branch": "develop",
@@ -69,10 +69,10 @@
         "html_url": "https://github.com/teableio"
       }
     },
-    "latestReleaseAt": "2026-12-19T14:07:17Z",
+    "latestReleaseAt": "2026-12-28T02:58:44Z",
     "homepage": "https://teable.ai",
     "sync": {
-      "syncedAt": "2026-12-23T09:44:22.775Z",
+      "syncedAt": "2026-12-29T10:33:40.263Z",
       "source": "api"
     },
     "html": {

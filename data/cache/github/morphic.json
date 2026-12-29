@@ -3,7 +3,7 @@
   "slug": "morphic",
   "repoUrl": "https://github.com/miurla/morphic",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:40:03.610Z",
+  "lastSuccessAt": "2026-12-29T10:30:44.092Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:17:52.739Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "miurla/morphic",
-      "stargazers_count": 9435,
-      "forks_count": 2382,
+      "stargazers_count": 9447,
+      "forks_count": 2384,
       "open_issues_count": 52,
       "language": "TypeScript",
-      "pushed_at": "2026-12-23T01:15:55Z",
-      "updated_at": "2026-12-23T09:36:58Z",
+      "pushed_at": "2026-12-29T01:25:50Z",
+      "updated_at": "2026-12-29T06:57:53Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -72,7 +72,7 @@
     "latestReleaseAt": "2026-12-19T02:02:17Z",
     "homepage": "https://chat.morphic.sh",
     "sync": {
-      "syncedAt": "2026-12-23T09:40:03.610Z",
+      "syncedAt": "2026-12-29T10:30:44.092Z",
       "source": "api"
     },
     "html": {

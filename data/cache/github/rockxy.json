@@ -6,16 +6,6 @@
   "lastSuccessAt": "2026-12-01T18:27:46.613Z",
   "partialFailures": [
     {
-      "at": "2026-12-23T09:43:05.357Z",
-      "source": "html",
-      "reason": "not found"
-    },
-    {
-      "at": "2026-12-27T09:52:57.201Z",
-      "source": "api",
-      "reason": "repository not found"
-    },
-    {
       "at": "2026-12-27T09:52:57.201Z",
       "source": "html",
       "reason": "not found"
@@ -27,6 +17,16 @@
     },
     {
       "at": "2026-12-27T17:02:06.578Z",
+      "source": "html",
+      "reason": "not found"
+    },
+    {
+      "at": "2026-12-29T10:29:23.211Z",
+      "source": "api",
+      "reason": "repository not found"
+    },
+    {
+      "at": "2026-12-29T10:29:23.211Z",
       "source": "html",
       "reason": "not found"
     }

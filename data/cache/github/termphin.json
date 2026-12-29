@@ -3,7 +3,7 @@
   "slug": "termphin",
   "repoUrl": "https://github.com/Termphin/Termphin",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:39:59.997Z",
+  "lastSuccessAt": "2026-12-29T10:30:41.645Z",
   "partialFailures": [
     {
       "at": "2026-12-01T17:39:56.534Z",
@@ -24,17 +24,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-23T09:39:59.997Z",
+      "syncedAt": "2026-12-29T10:30:41.645Z",
       "source": "api"
     },
     "repository": {
       "full_name": "Termphin/Termphin",
-      "stargazers_count": 52,
-      "forks_count": 2,
+      "stargazers_count": 75,
+      "forks_count": 3,
       "open_issues_count": 3,
       "language": "Dart",
-      "pushed_at": "2026-12-22T21:44:37Z",
-      "updated_at": "2026-12-22T02:28:52Z",
+      "pushed_at": "2026-12-28T20:57:00Z",
+      "updated_at": "2026-12-29T09:15:31Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -66,7 +66,7 @@
         "html_url": "https://github.com/Termphin"
       }
     },
-    "latestReleaseAt": "2026-12-20T10:58:24Z",
+    "latestReleaseAt": "2026-12-25T10:08:28Z",
     "homepage": "https://termphin.dev"
   },
   "health": {
@@ -91,15 +91,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Termphin/Termphin/releases/latest",
         "facts": {
-          "tag": "v1.19.0",
+          "tag": "v1.20.0",
           "assets": [
             "Termphin-x86_64.AppImage"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Termphin/Termphin/releases/tag/v1.19.0",
-          "fetchedAt": "2026-12-23T09:39:56.443Z"
+          "url": "https://github.com/Termphin/Termphin/releases/tag/v1.20.0",
+          "fetchedAt": "2026-12-29T10:30:38.678Z"
         }
       },
       {
@@ -108,19 +108,33 @@
         "label": "GitHub Releases",
         "url": "https://github.com/Termphin/Termphin/releases/latest",
         "facts": {
-          "tag": "v1.19.0",
+          "tag": "v1.20.0",
           "assets": [
             "Termphin.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/Termphin/Termphin/releases/tag/v1.19.0",
-          "fetchedAt": "2026-12-23T09:39:56.443Z"
+          "url": "https://github.com/Termphin/Termphin/releases/tag/v1.20.0",
+          "fetchedAt": "2026-12-29T10:30:38.678Z"
         }
       }
     ],
     "logos": [
+      {
+        "url": "https://github.com/Termphin/Termphin/blob/d37e35c09637b20db73d5aa38438f111c805a5e3/assets/icons/termphin_icon.png",
+        "path": "assets/icons/termphin_icon.png",
+        "blobSha": "3e128e4506929bb0942c5c730dde1c1ad7b0c9ee",
+        "format": "png",
+        "bytes": 20899,
+        "width": 512,
+        "height": 512,
+        "provenance": {
+          "source": "repo-asset",
+          "url": "https://github.com/Termphin/Termphin/blob/d37e35c09637b20db73d5aa38438f111c805a5e3/assets/icons/termphin_icon.png",
+          "fetchedAt": "2026-12-29T10:30:38.678Z"
+        }
+      },
       {
         "url": "https://github.com/Termphin/Termphin/blob/a7dda568bfca6e3a42eb0da9636b089b4ad74127/assets/logo.png",
         "path": "assets/logo.png",

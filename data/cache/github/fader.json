@@ -3,7 +3,7 @@
   "slug": "fader",
   "repoUrl": "https://github.com/pantafive/fader",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:37:40.033Z",
+  "lastSuccessAt": "2026-12-29T10:29:32.530Z",
   "partialFailures": [],
   "sourceDescription": "Menu bar volume mixer for macOS: per-app volume, one-click audio output switching, Bluetooth headphone control. Free, native, no telemetry.",
   "github": {
@@ -52,7 +52,7 @@
     "latestReleaseAt": "2026-12-22T12:14:19Z",
     "homepage": "https://fader.pantafive.dev",
     "sync": {
-      "syncedAt": "2026-12-23T09:37:40.033Z",
+      "syncedAt": "2026-12-29T10:29:32.530Z",
       "source": "api"
     }
   },

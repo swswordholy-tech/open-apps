@@ -3,7 +3,7 @@
   "slug": "posnic-pos",
   "repoUrl": "https://github.com/Posnic/POS",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:42:26.034Z",
+  "lastSuccessAt": "2026-12-29T10:32:20.809Z",
   "partialFailures": [
     {
       "at": "2026-09-29T13:20:43.013Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "Posnic/POS",
-      "stargazers_count": 55,
-      "forks_count": 56,
-      "open_issues_count": 450,
+      "stargazers_count": 69,
+      "forks_count": 59,
+      "open_issues_count": 478,
       "language": "JavaScript",
-      "pushed_at": "2026-12-23T09:41:43Z",
-      "updated_at": "2026-12-23T03:38:28Z",
+      "pushed_at": "2026-12-29T10:31:52Z",
+      "updated_at": "2026-12-29T03:33:00Z",
       "archived": false,
       "disabled": false,
       "default_branch": "develop",
@@ -80,7 +80,7 @@
     "latestReleaseAt": "2026-12-20T17:52:01Z",
     "homepage": "https://www.posnic.com/",
     "sync": {
-      "syncedAt": "2026-12-23T09:42:26.034Z",
+      "syncedAt": "2026-12-29T10:32:20.809Z",
       "source": "api"
     },
     "html": {

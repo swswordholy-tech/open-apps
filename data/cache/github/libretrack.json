@@ -3,7 +3,7 @@
   "slug": "libretrack",
   "repoUrl": "https://github.com/proninyaroslav/libretrack",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:37:51.309Z",
+  "lastSuccessAt": "2026-12-29T10:29:40.028Z",
   "partialFailures": [
     {
       "at": "2026-09-28T18:15:12.119Z",
@@ -191,7 +191,7 @@
       "contributorsKnown": 6
     },
     "sync": {
-      "syncedAt": "2026-12-23T09:37:51.309Z",
+      "syncedAt": "2026-12-29T10:29:40.028Z",
       "source": "api"
     },
     "languages": {

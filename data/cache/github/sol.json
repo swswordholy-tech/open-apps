@@ -3,7 +3,7 @@
   "slug": "sol",
   "repoUrl": "https://github.com/ospfranco/sol",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:43:28.027Z",
+  "lastSuccessAt": "2026-12-29T10:33:01.013Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:19:45.762Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "ospfranco/sol",
-      "stargazers_count": 3263,
-      "forks_count": 203,
-      "open_issues_count": 21,
+      "stargazers_count": 3269,
+      "forks_count": 204,
+      "open_issues_count": 23,
       "language": "TypeScript",
       "pushed_at": "2026-12-01T10:31:49Z",
-      "updated_at": "2026-12-22T11:16:57Z",
+      "updated_at": "2026-12-27T11:38:54Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -68,7 +68,7 @@
     },
     "latestReleaseAt": "2026-12-01T01:50:05Z",
     "sync": {
-      "syncedAt": "2026-12-23T09:43:28.027Z",
+      "syncedAt": "2026-12-29T10:33:01.013Z",
       "source": "api"
     },
     "html": {

@@ -3,7 +3,7 @@
   "slug": "openpost",
   "repoUrl": "https://github.com/getopenpost/openpost",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:41:17.261Z",
+  "lastSuccessAt": "2026-12-29T10:31:33.335Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:18:36.304Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "getopenpost/openpost",
-      "stargazers_count": 1249,
-      "forks_count": 183,
+      "stargazers_count": 1317,
+      "forks_count": 190,
       "open_issues_count": 6,
-      "language": "Go",
-      "pushed_at": "2026-12-22T22:03:47Z",
-      "updated_at": "2026-12-23T07:31:53Z",
+      "language": "TypeScript",
+      "pushed_at": "2026-12-28T20:55:54Z",
+      "updated_at": "2026-12-29T09:00:02Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -64,10 +64,10 @@
         "html_url": "https://github.com/getopenpost"
       }
     },
-    "latestReleaseAt": "2026-12-22T14:40:07Z",
+    "latestReleaseAt": "2026-12-28T17:32:42Z",
     "homepage": "https://openpo.st",
     "sync": {
-      "syncedAt": "2026-12-23T09:41:17.261Z",
+      "syncedAt": "2026-12-29T10:31:33.335Z",
       "source": "api"
     },
     "html": {
@@ -99,15 +99,15 @@
         "label": "GitHub Releases",
         "url": "https://github.com/getopenpost/openpost/releases/latest",
         "facts": {
-          "tag": "v9.26.0",
+          "tag": "v9.48.0",
           "assets": [
             "openpost-server-windows-amd64.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/getopenpost/openpost/releases/tag/v9.26.0",
-          "fetchedAt": "2026-12-23T09:41:14.977Z"
+          "url": "https://github.com/getopenpost/openpost/releases/tag/v9.48.0",
+          "fetchedAt": "2026-12-29T10:31:30.938Z"
         }
       }
     ],

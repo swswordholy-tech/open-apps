@@ -3,7 +3,7 @@
   "slug": "pocketbase",
   "repoUrl": "https://github.com/pocketbase/pocketbase",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:42:06.422Z",
+  "lastSuccessAt": "2026-12-29T10:32:14.913Z",
   "partialFailures": [
     {
       "at": "2026-09-30T16:19:13.160Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "pocketbase/pocketbase",
-      "stargazers_count": 61585,
-      "forks_count": 3779,
+      "stargazers_count": 61646,
+      "forks_count": 3781,
       "open_issues_count": 1,
       "language": "Go",
       "pushed_at": "2026-10-26T18:07:11Z",
-      "updated_at": "2026-12-23T08:43:27Z",
+      "updated_at": "2026-12-29T09:57:54Z",
       "archived": true,
       "disabled": false,
       "default_branch": "master",
@@ -64,7 +64,7 @@
     "latestReleaseAt": "2026-10-23T11:21:45Z",
     "homepage": "https://pocketbase.io",
     "sync": {
-      "syncedAt": "2026-12-23T09:42:06.422Z",
+      "syncedAt": "2026-12-29T10:32:14.913Z",
       "source": "api"
     },
     "html": {

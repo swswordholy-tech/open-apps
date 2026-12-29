@@ -3,7 +3,7 @@
   "slug": "relaticle",
   "repoUrl": "https://github.com/relaticle/relaticle",
   "source": "api",
-  "lastSuccessAt": "2026-12-23T09:43:03.344Z",
+  "lastSuccessAt": "2026-12-29T10:32:39.698Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:50:35.364Z",
@@ -30,12 +30,12 @@
   "github": {
     "repository": {
       "full_name": "relaticle/relaticle",
-      "stargazers_count": 1983,
-      "forks_count": 255,
-      "open_issues_count": 31,
+      "stargazers_count": 1989,
+      "forks_count": 254,
+      "open_issues_count": 41,
       "language": "PHP",
-      "pushed_at": "2026-12-23T02:23:37Z",
-      "updated_at": "2026-12-22T12:23:28Z",
+      "pushed_at": "2026-12-29T01:47:48Z",
+      "updated_at": "2026-12-29T01:34:46Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -70,10 +70,10 @@
         "html_url": "https://github.com/relaticle"
       }
     },
-    "latestReleaseAt": "2026-12-22T13:00:07Z",
+    "latestReleaseAt": "2026-12-27T20:59:08Z",
     "homepage": "https://relaticle.com",
     "sync": {
-      "syncedAt": "2026-12-23T09:43:03.344Z",
+      "syncedAt": "2026-12-29T10:32:39.698Z",
       "source": "api"
     },
     "html": {
